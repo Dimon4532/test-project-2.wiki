@@ -44,3 +44,43 @@ docker-compose logs -f
 # Остановка
 docker-compose down
 ```
+
+### 4. Запуск в IDE (для разработки)
+
+#### Producer Service:
+
+```bash 
+cd producer-service 
+mvn spring-boot:run
+```
+
+#### Consumer Service:
+
+```bash 
+cd consumer-service 
+mvn spring-boot:run
+```
+
+## Проверка работы
+
+### Health Check
+
+```bash
+# Producer Service
+curl http://localhost:8080/actuator/health
+
+# Consumer Service
+curl http://localhost:8081/actuator/health
+```
+
+### Kafka UI
+Откройте в браузере: http://localhost:9000
+
+### PostgreSQL
+```bash 
+Host: localhost 
+Port: 5432 
+Database: employees_db 
+User: admin 
+Password: ******
+```
