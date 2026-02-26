@@ -17,5 +17,6 @@
 
 ### 1. Клонирование репозитория
 ```bash
- git clone [https://github.com/your-username/test-project-2.git](https://github.com/your-username/test-project-2.git) cd test-project-2
+ git clone https://github.com/your-username/test-project-2.git 
+ cd test-project-2
 ```
