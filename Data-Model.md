@@ -21,3 +21,17 @@ Employee (abstract)
 | department | Department | Департамент | ✅ |
 | createdAt | LocalDateTime | Дата создания | ✅ (auto) |
 | updatedAt | LocalDateTime | Дата обновления | ✅ (auto) |
+
+## Специфичные поля по типам
+
+### Developer
+- `programmingLanguage` - основной язык программирования
+- `yearsOfExperience` - годы опыта
+
+### Manager
+- `teamSize` - размер команды
+- `trainingHours` - часы обучения
+
+### TeamLead (extends Developer)
+- Наследует все от Developer
+- `teamMembers` - список членов команды
