@@ -18,3 +18,13 @@
 
 ## 🚀 Быстрый старт
 
+```bash
+#Клонирование репозитория
+git clone https://github.com/your-username/test-project-2.git
+
+#Запуск через Docker Compose
+docker-compose up -d
+
+#Проверка работы
+curl http://localhost:8080/actuator/health
+```
