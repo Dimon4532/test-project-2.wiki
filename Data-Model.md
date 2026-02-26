@@ -47,3 +47,15 @@ Employee (abstract)
 | employee_type | VARCHAR(50) | Discriminator |
 | created_at | TIMESTAMP | NOT NULL |
 | updated_at | TIMESTAMP | NOT NULL |
+
+
+## Бизнес-правила
+
+### Валидация зарплаты
+- Минимум: 0
+- Максимум: 50,000
+
+### Ограничения
+- ID должен быть уникальным
+- Имя не может быть пустым
+- Департамент должен быть из enum
